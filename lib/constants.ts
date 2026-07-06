@@ -74,8 +74,8 @@ export const PROJECTS = [
     title: "Uniooh",
     description: "Herramienta para equipos de ventas que agilizar las cotizaciones de espacios publicitarios",
     image: "/images/uniooh-mokup.webp",
-    link: "https://github.com",
-    tags: ["react", "maplibre JS"],
+    link: "https://uniooh.vercel.app/",
+    tags: ["react", "konvaJS"],
   },
 ];
 
