@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+:root {
+  /* Colors - Black & White Minimalist Palette */
+  --color-bg-dark: #000000;
+  --color-bg-light: #ffffff;
+  --color-bg-gray: #f4f4f5;
+  --color-bg-card: #ffffff;
+  
+  --color-text-dark: #000000;
+  --color-text-light: #ffffff;
+  --color-text-secondary-dark: #52525b; /* zinc-600 */
+  --color-text-secondary-light: #a1a1aa; /* zinc-400 */
+  
+  --color-border-light: #e4e4e7; /* zinc-200 */
+  --color-border-dark: #27272a; /* zinc-800 */
+
+  /* Fluid Typography with clamp() */
+  --font-size-hero: clamp(2.25rem, 6vw, 4.5rem);
+  --font-size-h2: clamp(1.75rem, 4vw, 2.75rem);
+  --font-size-body: clamp(0.95rem, 1.2vw, 1.05rem);
+
+  /* Dynamic Spacings */
+  --space-section: clamp(4rem, 8vw, 7rem);
+  --space-gap: clamp(1rem, 2vw, 1.5rem);
+
+  /* Border radius and shadows */
+  --radius-card: 0.75rem; /* More clean & subtle than rounded-2xl */
+  --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.04);
+}
+
+@theme {
+  --color-primary: #2563eb;
+  
+  --color-bg-dark: var(--color-bg-dark);
+  --color-bg-light: var(--color-bg-light);
+  --color-bg-gray: var(--color-bg-gray);
+  --color-bg-card: var(--color-bg-card);
+  
+  --color-text-dark: var(--color-text-dark);
+  --color-text-light: var(--color-text-light);
+  --color-text-secondary-dark: var(--color-text-secondary-dark);
+  --color-text-secondary-light: var(--color-text-secondary-light);
+  
+  --color-border-light: var(--color-border-light);
+  --color-border-dark: var(--color-border-dark);
+
+  --font-hero: var(--font-size-hero);
+  --font-h2: var(--font-size-h2);
+  --font-body: var(--font-size-body);
+
+  --spacing-section: var(--space-section);
+  --spacing-gap: var(--space-gap);
+
+  --radius-card: var(--radius-card);
+  --shadow-card: var(--shadow-card);
+
+  --font-sans: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+  --font-mono: var(--font-geist-mono), monospace;
+
+  /* Custom Animations */
+  --animate-loop-scroll: loop-scroll 90s linear infinite;
+  --animate-loop-scroll-reverse: loop-scroll-reverse 90s linear infinite;
+  --animate-loop-scroll-fast: loop-scroll 50s linear infinite;
+}
+
+@keyframes loop-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+@keyframes loop-scroll-reverse {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+/* Custom Base Styles */
+body {
+  background-color: var(--color-bg-light);
+  color: var(--color-text-dark);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-bg-light);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border-light);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-text-secondary-dark);
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
